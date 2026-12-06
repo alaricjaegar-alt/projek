@@ -79,11 +79,9 @@ int main() {
     cout << "=========================================" << endl;
     cout << "                Bon appétit!          " << endl;
     cout << "=========================================" << endl;
-
-    // [PERUBAHAN 2] Menambahkan system("pause") tepat sebelum return 0;
-    // Fungsinya untuk menahan layar terminal agar tidak langsung tertutup setelah nota dicetak,
-    // sehingga kamu bisa membaca nota terlebih dahulu sampai menekan tombol apa saja di keyboard.
+    
     system("pause");
+    // Fungsinya untuk menahan layar terminal agar tidak langsung tertutup setelah nota dicetak
 
     return 0;
 }
