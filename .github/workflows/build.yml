@@ -1,0 +1,22 @@
+name: Build C++ to EXE
+
+on:
+  push:
+    branches: [ "main", "master" ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Compile C++ Code
+      run: g++ main.cpp -o restoran.exe
+
+    - name: Upload Artifact (EXE)
+      uses: actions/upload-artifact@v4
+      with:
+        name: program-restoran
+        path: restoran.exe
