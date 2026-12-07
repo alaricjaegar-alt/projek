@@ -7,7 +7,7 @@ using namespace std;
 
 // nama makanan
 int main() {
-    string makanan[4] = {"Ratatouille Provençale", "Bisque de homard", "Soupe à l'oignon gratinée", "Crème brûlée aux fruits rouge"};
+    string makanan[4] = {"Ratatouille Provencale", "Bisque de homard", "Soupe a l'oignon gratinee", "Creme brulee aux fruits rouge"};
     int harga[4] = {150, 220, 180, 130};
     int pesanan[4] = {0, 0, 0, 0};
 
