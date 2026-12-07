@@ -81,7 +81,6 @@ int main() {
     cout << "=========================================" << endl;
     
     system("pause");
-    // Fungsinya untuk menahan layar terminal agar tidak langsung tertutup setelah nota dicetak
-
+    // nahan layar biar ga langsung keluar
     return 0;
 }
