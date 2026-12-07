@@ -1,9 +1,11 @@
 #include <iostream>
 #include <sstream>
-// [PERUBAHAN 1] Menambahkan library <cstdlib> agar fungsi system("pause") bisa dikenali dan dijalankan
+//biar ga kluar
 #include <cstdlib> 
 using namespace std;
 
+
+// nama makanan
 int main() {
     string makanan[4] = {"Ratatouille Provençale", "Bisque de homard", "Soupe à l'oignon gratinée", "Crème brûlée aux fruits rouge"};
     int harga[4] = {150, 220, 180, 130};
@@ -23,7 +25,7 @@ int main() {
     char lagi;
     totalfix = 0;
     total = 0;
-
+// pilih menu
     do {
         cout << "Pilih menu(1-4)" << endl;
         cin >> pilihan;
@@ -42,12 +44,16 @@ int main() {
             cout << "Pilihan ga ada!" << endl;
         }
 
+
+        // pilih lagi
         cout << "Total sementara : " << total << "K" << endl;
         cout << "Mau pesan lagi? (y/n): ";
         cin >> lagi;
 
     } while (lagi == 'y' || lagi == 'Y');
 
+
+    // diskon
     if (total >= 1000) {
         cout << "Pembelian di atas 1000K! Kamu dapat diskon 10%." << endl;
         totalfix = total - (total * 0.10);
@@ -58,12 +64,14 @@ int main() {
         cout << "Tidak ada diskon yang tersedia dalam pembelian mu." << endl;
         totalfix = total;
     }
-
+// nota
     cout << "Mencetak nota.." << endl;
     cout << "                    " << endl;
     cout << "=========================================" << endl;
     cout << "          La Maison Doore" << endl;
     cout << "_________________________________________" << endl;
+
+    // hitung jumlah pesanan
     for (int i = 0; i < 4; i++) {
         if (pesanan[i] > 0) {
             cout << makanan[i] << endl;
